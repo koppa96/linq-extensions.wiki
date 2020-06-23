@@ -1,5 +1,4 @@
-# Aggregation
-## Introduction
+# Introduction
 In this section we are going to cover the methods that are about calculating an aggregated value from the sequence. Let's start out with this test data, so the people array is an array of objects that implement the `Person` interface:
 ```typescript
 export interface Person {
@@ -11,6 +10,7 @@ export interface Person {
 const people: Person[] = [...];
 ```
 
+# Methods for aggregating
 ## `Iterable<T>.aggregate<A>(seed: A, accumulator: BiSelector<A, T, A>): A`
 The `aggregate` method is used for calculating a basic aggregated value from the sequence. The aggregated value is first initialized with the `seed` value, then for each element in the sequence the accumulator function is called with the current value of the accumulated value, and the element. This function must return a new accumulated value based on those parameters. After the accumulator function has been invoked for each element of the sequence, the accumulated value is returned as a result.
 
@@ -20,4 +20,31 @@ It works basically like the `reduce` method of `Array` except it is evaluated la
 In this example we want to place the names of all people into one `string` separated by commas.
 ```typescript
 const result = people.aggregate('', (accumulate, person) => accumulate + person.name + ',');
+```
+
+## `Iterable<T>.average(): number`
+The `average` method returns the average of the numbers in the sequence if the sequence only consists of numbers. If there are elements in the sequence that are not numbers, a runtime error is thrown.
+
+### Example
+```typescript
+const numbers = [1, 2, 3, 4, 5];
+const result = numbers.average(); // 3
+```
+
+## `Iterable<T>.averageOf(selector: Selector<T, number>): number`
+The `averageOf` method calculates the average of each value that is selected for each element by the given selector method.
+
+### Example
+In this example we want to get the average age of the people in the people array.
+```typescript
+const result = people.averageOf(person => person.age);
+```
+
+## `Iterable<T>.count(predicate?: Predicate<T>): number`
+The `count` method calculates how many elements in the sequence match the given predicate function. If no predicate function is given, it returns the count of all the elements in the sequence.
+
+### Example
+In this example we want to check how many people are older than 30 years.
+```typescript
+const result = people.count(person => person.age > 30);
 ```
