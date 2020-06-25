@@ -28,7 +28,7 @@ const people: Person[] = [...];
 const result = people.toMap(person => person.name, person => pets.length); // Map<string, number>
 ```
 
-## Iterable<T>.toSet(): Set<T>
+## `Iterable<T>.toSet(): Set<T>`
 The `toSet` method enumerates the elements of the sequence and returns them in a Set. Note that this is going to result in the filtering of the duplicate elements.
 
 ### Example
