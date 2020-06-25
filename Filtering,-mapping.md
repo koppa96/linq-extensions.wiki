@@ -73,7 +73,7 @@ const pets = people.selectMany(person => person.pets); // Iterable<string> conta
 const ownerNamesWithPets = people.selectMany(
   person => person.pets,
   (person, pet) => ({ ownerName: person.name, pet })
-); // Iteralbe<{ownerName: string; pet: string;}>
+); // Iterable<{ownerName: string; pet: string;}>
 ```
 
 ## `Iterable<T>.where(predicate: Predicate<T>): Iterable<T>`
