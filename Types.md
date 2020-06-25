@@ -37,4 +37,4 @@ A `Grouping<K, V>` represents a grouped sequence of elements by a key of type `K
 Exposes an `IterableIterator<T>` which can be used to iterate over the elements of the `Iterable<T>`.
 
 ### Methods
- - `abstract [Symbol.iterator](): IterableIterator<T>` - Defines an abstract way to iterate over the elements of the implementer's elements
+ - `abstract [Symbol.iterator](): IterableIterator<T>` - Defines an abstract way to iterate over the elements of the implementer.
