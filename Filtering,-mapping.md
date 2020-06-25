@@ -9,14 +9,7 @@ export interface Person {
   pets: string[];
 }
 
-export interface Car {
-  id: string;
-  licensePlate: string;
-  ownerId: string;
-}
-
 const people: Person[] = [...];
-const cars: Car[] = [...];
 ```
 
 # Methods for filtering and mapping
