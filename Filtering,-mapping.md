@@ -38,7 +38,7 @@ The `groupBy` method groups the elements of the sequence into groups where the v
 In this example we group the people by their age, and iterate over the result groups, and each element of the groups.
 ```typescript
 for (const group of people.groupBy(person => person.age)) {
-  console.log(`${group.key} olds:`);
+  console.log(`${group.key} year olds:`);
   for (const person of group) {
     console.log(person.name);
   }
