@@ -1,1 +1,40 @@
-Welcome to the linq-extensions wiki!
+## Welcome to the LINQ-extensions wiki! 
+
+Here you can find the documentation of the operators implemented in the library. The amount of operators is overwhelming so they are split into categories. Each category wiki page contains the detailed description of methods with some examples.
+
+## [Aggregation](../Aggregation)
+ - [`Iterable<T>.aggregate<A>(seed: A, accumulator: BiSelector<A, T, A>): A`](../Aggregation#iterabletaggregateaseed-a-accumulator-biselectora-t-a-a)
+ - [`Iterable<T>.average(): number`](../Aggregation#iterabletaverage-number)
+ - [`Iterable<T>.averageOf(selector: Selector<T, number>): number`](../Aggregation#iterabletaverageofselector-selectort-number-number)
+ - [`Iterable<T>.count(predicate?: Predicate<T>): number`](../Aggregation#iterabletcountpredicate-predicatet-number)
+ - [`Iterable<T>.max(comparator?: Comparator<T>): T`](../Aggregation#iterabletmaxcomparator-comparatort-t)
+ - [`Iterable<T>.maxBy<P>(selector: Selector<T, P>, comparator?: Comparator<P>): T`](../Aggregation#iterabletmaxbypselector-selectort-p-comparator-comparatorp-t)
+ - [`Iterable<T>.maxOf<P>(selector: Selector<T, P>, comparator?: Comparator<P>): P`](../Aggregation#iterabletmaxofpselector-selectort-p-comparator-comparatorp-p)
+ - [`Iterable<T>.min(comparator?: Comparator<T>): T`](../Aggregation#iterabletmincomparator-comparatort-t)
+ - [`Iterable<T>.minBy<P>(selector: Selector<T, P>, comparator?: Comparator<P>): T`](../Aggregation#iterabletminbypselector-selectort-p-comparator-comparatorp-t)
+ - [`Iterable<T>.minOf<P>(selector: Selector<T, P>, comparator?: Comparator<P>): P`](../Aggregation#iterabletminofpselector-selectort-p-comparator-comparatorp-p)
+ - [`Iterable<T>.sum(): number`](../Aggregation#iterabletsum-number)
+ - [`Iterable<T>.sumOf(selector: Selector<T, number>): number`](../Aggregation#iterabletsumofselector-selectort-number-number)
+
+## [Enumeration](../Enumeration)
+ - [`Iterable<T>.toArray(): T[]`](../Enumeration#iterablettoarray-t)
+ - [`Iterable<T>.toMap<K, V>(keySelector: Selector<T, K>, valueSelector: Selector<T, V>): Map<K, V>`](../Enumeration#iterablettomapk-vkeyselector-selectort-k-valueselector-selectort-v-mapk-v)
+ - [`Iterable<T>.toSet(): Set<T>`](../Enumeration#iterablettoset-sett)
+
+## [Filtering, mapping](../Filtering,-mapping)
+ - [`Iterable<T>.distinct(equalityCheck?: EqualityCheck<T>): Iterable<T>`](../Filtering,-mapping#iterabletdistinctequalitycheck-equalitycheckt-iterablet)
+ - [`Iterable<T>.distinctBy<P>(selector: Selector<T, P>, equalityCheck?: EqualityCheck<P>): Iterable<T>`](../Filtering,-mapping#iterabletdistinctbypselector-selectort-p-equalitycheck-equalitycheckp-iterablet)
+ - [`Iterable<T>.groupBy<K>(keySelector: Selector<T, K>, equalityCheck?: EqualityCheck<K>): Iterable<Grouping<K, T>>`](../Filtering,-mapping#iterabletgroupbykkeyselector-selectort-k-equalitycheck-equalitycheckk-iterablegroupingk-t)
+ - [`Iterable<T>.select<R>(selector: Selector<T, R>): Iterable<R>`](../Filtering,-mapping#iterabletselectrselector-selectort-r-iterabler)
+ - [`Iterable<T>.selectMany<C, R = C>(collectionSelector: Selector<T, Iterable<C>>, selector?: BiSelector<T, C, R>): Iterable<R>`](../Filtering,-mapping#iterabletselectmanyc-r--ccollectionselector-selectort-iterablec-selector-biselectort-c-r-iterabler)
+ - [`Iterable<T>.where(predicate: Predicate<T>): Iterable<T>`](../Filtering,-mapping#iterabletwherepredicate-predicatet-iterablet)
+
+## [Types](../Types)
+ - [`Predicate<T>`](../Types#predicatet)
+ - [`BiPredicate<T, O>`](../Types#bipredicatet-o)
+ - [`Selector<T, R>`](../Types#selectort-r)
+ - [`BiSelector<T, O, R>`](../Types#biselectort-o-r)
+ - [`EqualityCheck<T>`](../Types#equalitycheckt)
+ - [`Comparator<T>`](../Types#comparatort)
+ - [`Grouping<K, V>`](../Types#groupingk-v)
+ - [`Iterable<T>`](../Types#iterablet)
