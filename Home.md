@@ -16,6 +16,15 @@ Here you can find the documentation of the operators implemented in the library.
  - [`Iterable<T>.sum(): number`](./Aggregation#iterabletsum-number)
  - [`Iterable<T>.sumOf(selector: Selector<T, number>): number`](./Aggregation#iterabletsumofselector-selectort-number-number)
 
+## [Element finding](./Element-finding)
+ - [`Iterable<T>.elementAt(index: number): T`](./Element-finding#iterabletelementatindex-number-t)
+ - [`Iterable<T>.first(predicate?: Predicate<T>): T`](./Element-finding#iterabletfirstpredicate-predicatet-t)
+ - [`Iterable<T>.firstOrNull(predicate?: Predicate<T>): T | null`](./Element-finding#iterabletfirstornullpredicate-predicatet-t--null)
+ - [`Iterable<T>.last(predicate?: Predicate<T>): T`](./Element-finding#iterabletlastpredicate-predicatet-t)
+ - [`Iterable<T>.lastOrNull(predicate?: Predicate<T>): T | null`](./Element-finding#iterabletlastornullpredicate-predicatet-t--null)
+ - [`Iterable<T>.single(predicate?: Predicate<T>): T`](./Element-finding#iterabletsinglepredicate-predicatet-t)
+ - [`Iterable<T>.singleOrNull(predicate?: Predicate<T>): T | null`](./Element-finding#iterabletsingleornullpredicate-predicatet-t--null)
+
 ## [Enumeration](./Enumeration)
  - [`Iterable<T>.toArray(): T[]`](./Enumeration#iterablettoarray-t)
  - [`Iterable<T>.toMap<K, V>(keySelector: Selector<T, K>, valueSelector: Selector<T, V>): Map<K, V>`](./Enumeration#iterablettomapk-vkeyselector-selectort-k-valueselector-selectort-v-mapk-v)
