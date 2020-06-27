@@ -38,6 +38,18 @@ Here you can find the documentation of the operators implemented in the library.
  - [`Iterable<T>.selectMany<C, R = C>(collectionSelector: Selector<T, Iterable<C>>, selector?: BiSelector<T, C, R>): Iterable<R>`](./Filtering,-mapping#iterabletselectmanyc-r--ccollectionselector-selectort-iterablec-selector-biselectort-c-r-iterabler)
  - [`Iterable<T>.where(predicate: Predicate<T>): Iterable<T>`](./Filtering,-mapping#iterabletwherepredicate-predicatet-iterablet)
 
+## [Sequence merging](./Sequence-merging)
+ - [`Iterable<T>.append(element: T): Iterable<T>`](./Sequence-merging#iterabletappendelement-t-iterablet)
+ - [`Iterable<T>.appendMany(iterable: Iterable<T>): Iterable<T>`](./Sequence-merging#iterabletappendmanyiterable-iterablet-iterablet)
+ - [`Iterable<T>.innerJoin<O, R>(otherIterable: Iterable<O>, condition: BiPredicate<T, O>, selector: BiSelector<T, O, R>): Iterable<R>`](./Sequence-merging#iterabletinnerjoino-rotheriterable-iterableo-condition-bipredicatet-o-selector-biselectort-o-r-iterabler)
+ - [`Iterable<T>.intersect(otherIterable: Iterable<T>, equalityCheck?: EqualityCheck<T>): Iterable<T>`](./Sequence-merging#iterabletintersectotheriterable-iterablet-equalitycheck-equalitycheckt-iterablet)
+ - [`Iterable<T>.leftJoin<O, R>(otherIterable: Iterable<O>, condition: BiPredicate<T, O>, selector: BiSelector<T, O | null, R>): Iterable<R>`](./Sequence-merging#iterabletleftjoino-rotheriterable-iterableo-condition-bipredicatet-o-selector-biselectort-o--null-r-iterabler)
+ - [`Iterable<T>.outerJoin<O, R>(otherIterable: Iterable<O>, condition: BiPredicate<T, O>, selector: BiSelector<T | null, O | null, R>): Iterable<R>`](./Sequence-merging#iterabletouterjoino-rotheriterable-iterableo-condition-bipredicatet-o-selector-biselectort--null-o--null-r-iterabler)
+ - [`Iterable<T>.prepend(element: T): Iterable<T>`](./Sequence-merging#iterabletprependelement-t-iterablet)
+ - [`Iterable<T>.prependMany(iterable: Iterable<T>): Iterable<T>`](./Sequence-merging#iterabletprependmanyiterable-iterablet-iterablet)
+ - [`Iterable<T>.rightJoin<O, R>(otherIterable: Iterable<O>, condition: BiPredicate<T, O>, selector: BiSelector<T | null, O, R>): Iterable<R>`](./Sequence-merging#iterabletrightjoino-rotheriterable-iterableo-condition-bipredicatet-o-selector-biselectort--null-o-r-iterabler)
+ - [`Iterable<T>.union(otherIterable: Iterable<T>, equalityCheck?: EqualityCheck<T>): Iterable<T>`](./Sequence-merging#iterabletunionotheriterable-iterablet-equalitycheck-equalitycheckt-iterablet)
+
 ## [Types](./Types)
  - [`Predicate<T>`](./Types#predicatet)
  - [`BiPredicate<T, O>`](./Types#bipredicatet-o)
