@@ -50,6 +50,14 @@ Here you can find the documentation of the operators implemented in the library.
  - [`Iterable<T>.rightJoin<O, R>(otherIterable: Iterable<O>, condition: BiPredicate<T, O>, selector: BiSelector<T | null, O, R>): Iterable<R>`](./Sequence-merging#iterabletrightjoino-rotheriterable-iterableo-condition-bipredicatet-o-selector-biselectort--null-o-r-iterabler)
  - [`Iterable<T>.union(otherIterable: Iterable<T>, equalityCheck?: EqualityCheck<T>): Iterable<T>`](./Sequence-merging#iterabletunionotheriterable-iterablet-equalitycheck-equalitycheckt-iterablet)
 
+## [Skipping and taking](./Skipping-and-taking)
+ - [`Iterable<T>.skip(count: number): Iterable<T>`](./Skipping-and-taking#iterabletskipcount-number-iterablet)
+ - [`Iterable<T>.skipLast(count: number): Iterable<T>`](./Skipping-and-taking#iterabletskiplastcount-number-iterablet)
+ - [`Iterable<T>.skipWhile(predicate: Predicate<T>): Iterable<T>`](./Skipping-and-taking#iterabletskipwhilepredicate-predicatet-iterablet)
+ - [`Iterable<T>.take(count: number): Iterable<T>`](./Skipping-and-taking#iterablettakecount-number-iterablet)
+ - [`Iterable<T>.takeLast(count: number): Iterable<T>`](./Skipping-and-taking#iterablettakelastcount-number-iterablet)
+ - [`Iterable<T>.takeWhile(predicate: Predicate<T>): Iterable<T>`](./Skipping-and-taking#iterablettakewhilepredicate-predicatet-iterablet)
+
 ## [Types](./Types)
  - [`Predicate<T>`](./Types#predicatet)
  - [`BiPredicate<T, O>`](./Types#bipredicatet-o)
