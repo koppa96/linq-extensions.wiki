@@ -16,6 +16,11 @@ Here you can find the documentation of the operators implemented in the library.
  - [`Iterable<T>.sum(): number`](./Aggregation#iterabletsum-number)
  - [`Iterable<T>.sumOf(selector: Selector<T, number>): number`](./Aggregation#iterabletsumofselector-selectort-number-number)
 
+## [Condition checking](./Condition-checking)
+ - [`Iterable<T>.any(predicate: Predicate<T>): boolean`](./Condition-checking#iterabletanypredicate-predicatet-boolean)
+ - [`Iterable<T>.all(predicate: Predicate<T>): boolean`](./Condition-checking#iterabletallpredicate-predicatet-boolean)
+ - [`Iterable<T>.sequenceEqual(sequence: Iterable<T>, equalityCheck?: EqualityCheck<T>): boolean`](./Condition-checking#iterabletsequenceequalsequence-iterablet-equalitycheck-equalitycheckt-boolean)
+
 ## [Element finding](./Element-finding)
  - [`Iterable<T>.elementAt(index: number): T`](./Element-finding#iterabletelementatindex-number-t)
  - [`Iterable<T>.first(predicate?: Predicate<T>): T`](./Element-finding#iterabletfirstpredicate-predicatet-t)
