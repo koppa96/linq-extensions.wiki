@@ -43,6 +43,13 @@ Here you can find the documentation of the operators implemented in the library.
  - [`Iterable<T>.selectMany<C, R = C>(collectionSelector: Selector<T, Iterable<C>>, selector?: BiSelector<T, C, R>): Iterable<R>`](./Filtering,-mapping#iterabletselectmanyc-r--ccollectionselector-selectort-iterablec-selector-biselectort-c-r-iterabler)
  - [`Iterable<T>.where(predicate: Predicate<T>): Iterable<T>`](./Filtering,-mapping#iterabletwherepredicate-predicatet-iterablet)
 
+## [Ordering](./Ordering)
+ - [`Iterable<T>.orderBy<P>(selector: Selector<T, P>, comparator?: Comparator<P>): OrderedIterable<T>`](./Ordering#iterabletorderbypselector-selectort-p-comparator-comparatorp-orderediterablet)
+ - [`Iterable<T>.orderByDescending<P>(selector: Selector<T, P>, comparator?: Comparator<P>): OrderedIterable<T>`](./Ordering#iterabletorderbydescendingpselector-selectort-p-comparator-comparatorp-orderediterablet)
+ - [`Iterable<T>.reverse(): Iterable<T>`](./Ordering#iterabletreverse-iterablet)
+ - [`OrderedIterable<T>.thenBy<P>(selector: Selector<T, P>, comparator?: Comparator<P>): OrderedIterable<T>`](./Ordering#orderediterabletthenbypselector-selectort-p-comparator-comparatorp-orderediterablet)
+ - [`OrderedIterable<T>.thenByDescending<P>(selector: Selector<T, P>, comparator?: Comparator<P>): OrderedIterable<T>`](./Ordering#orderediterabletthenbydescendingpselector-selectort-p-comparator-comparatorp-orderediterablet)
+
 ## [Sequence merging](./Sequence-merging)
  - [`Iterable<T>.append(element: T): Iterable<T>`](./Sequence-merging#iterabletappendelement-t-iterablet)
  - [`Iterable<T>.appendMany(iterable: Iterable<T>): Iterable<T>`](./Sequence-merging#iterabletappendmanyiterable-iterablet-iterablet)
