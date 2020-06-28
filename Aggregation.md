@@ -118,5 +118,5 @@ The `sumOf` method calculates the sum of each value that is selected for each el
 ### Example
 In this example we want to calculate how many pets the people have.
 ```typescript
-const result = people.sum(x => x.pets.length);
+const result = people.sumOf(x => x.pets.length);
 ```
