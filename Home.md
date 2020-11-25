@@ -44,9 +44,9 @@ Here you can find the documentation of the operators implemented in the library.
  - [`Iterable<T>.where(predicate: Predicate<T>): Iterable<T>`](./Filtering,-mapping#iterabletwherepredicate-predicatet-iterablet)
 
 ## [Ordering](./Ordering)
+ - [`Iterable<T>.backwards(): Iterable<T>`](./Ordering#iterabletbackwards-iterablet)
  - [`Iterable<T>.orderBy<P>(selector: Selector<T, P>, comparator?: Comparator<P>): OrderedIterable<T>`](./Ordering#iterabletorderbypselector-selectort-p-comparator-comparatorp-orderediterablet)
  - [`Iterable<T>.orderByDescending<P>(selector: Selector<T, P>, comparator?: Comparator<P>): OrderedIterable<T>`](./Ordering#iterabletorderbydescendingpselector-selectort-p-comparator-comparatorp-orderediterablet)
- - [`Iterable<T>.reverse(): Iterable<T>`](./Ordering#iterabletreverse-iterablet)
  - [`OrderedIterable<T>.thenBy<P>(selector: Selector<T, P>, comparator?: Comparator<P>): OrderedIterable<T>`](./Ordering#orderediterabletthenbypselector-selectort-p-comparator-comparatorp-orderediterablet)
  - [`OrderedIterable<T>.thenByDescending<P>(selector: Selector<T, P>, comparator?: Comparator<P>): OrderedIterable<T>`](./Ordering#orderediterabletthenbydescendingpselector-selectort-p-comparator-comparatorp-orderediterablet)
 
