@@ -17,7 +17,7 @@ The `reverse` method returns a sequence that contain the elements of the source 
 
 ### Example
 ```typescript
-const result = [1, 2, 3, 4].reverse().toArray(); // [4, 3, 2, 1]
+const result = [1, 2, 3, 4].backwards().toArray(); // [4, 3, 2, 1]
 ```
 
 ## `Iterable<T>.orderBy<P>(selector: Selector<T, P>, comparator?: Comparator<P>): OrderedIterable<T>`
