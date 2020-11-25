@@ -12,6 +12,14 @@ const people: Person[] = [...];
 ```
 
 # Methods for ordering
+## `Iterable<T>.backwards(): Iterable<T>`
+The `reverse` method returns a sequence that contain the elements of the source sequence in a reverse order.
+
+### Example
+```typescript
+const result = [1, 2, 3, 4].reverse().toArray(); // [4, 3, 2, 1]
+```
+
 ## `Iterable<T>.orderBy<P>(selector: Selector<T, P>, comparator?: Comparator<P>): OrderedIterable<T>`
 The `orderBy` method orders the elements of the source sequence by the selected values ascending. Optionally a comparator can be passed as an argument that implements the comparison logic. The method returns an `OrderedIterable<T>`, which lets you define additional orderings for your ordered sequence.
 
@@ -32,14 +40,6 @@ The ordering does not execute immediately. The `OrderedIterable<T>` is ordered e
 ```typescript
 const result = [3, 2, 4, 1].orderByDescending(x => x).toArray(); // [4, 3, 2, 1]
 const result2 = people.orderByDescending(person => person.name); // OrderedIterable<Person>, containing the people ordered by their names descending
-```
-
-## `Iterable<T>.reverse(): Iterable<T>`
-The `reverse` method returns a sequence that contain the elements of the source sequence in a reverse order.
-
-### Example
-```typescript
-const result = [1, 2, 3, 4].reverse().toArray(); // [4, 3, 2, 1]
 ```
 
 ## `OrderedIterable<T>.thenBy<P>(selector: Selector<T, P>, comparator?: Comparator<P>): OrderedIterable<T>`
